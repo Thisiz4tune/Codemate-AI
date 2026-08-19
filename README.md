@@ -36,3 +36,7 @@ Ollama
 Llama 3.2 3B
  ↓
 AI Response
+
+## 👨‍💻 Author
+
+Built as a local AI project using Python and Ollama.
